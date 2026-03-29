@@ -1,0 +1,10 @@
+{
+  "email_user": "your_email@example.com",
+  "email_pass": "your_email_password",
+  "imap_server": "imap.qiye.163.com",
+  "subject_keyword": "回款",
+  "allowed_senders": [
+    "sender1@example.com",
+    "sender2@example.com"
+  ]
+}

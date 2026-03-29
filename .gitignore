@@ -1,0 +1,25 @@
+# 日志文件
+logs/
+*.log
+
+# CSV 数据文件
+*.csv
+
+# 不需要上传的子目录
+contract-api/
+
+# 敏感配置 (凭证、密码)
+email_filter_config.json
+
+# Python 虚拟环境与缓存
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store
